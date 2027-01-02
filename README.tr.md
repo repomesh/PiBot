@@ -30,11 +30,7 @@ Web sitesi ve indirmeler: <https://pibot.space> · Kullanıcı kılavuzu: [docs/
 ## Sponsors
 
 <a href="https://modelgo.ai/?utm_source=pibot&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=pibot&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/sponsors/modelgo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/sponsors/modelgo-light.svg" />
-    <img src="docs/assets/sponsors/modelgo-light.svg" alt="ModelGo" height="36" />
-  </picture>
+  <img src="docs/assets/sponsors/modelgo-en.jpg" alt="ModelGo: one API key for 100+ models" width="800" />
 </a>
 
 One API key, every model.
@@ -131,6 +127,10 @@ Sürümler henüz bir Apple Developer ID veya Windows kod imzalama sertifikasıy
 - **Windows:** SmartScreen görünürse **Ek bilgi › Yine de çalıştır**'a tıklayın. Windows ve Linux (AppImage) uygulama içinden güncellenir.
 
 Tüm yükleyiciler bu depodan GitHub Actions ile derlenir ve doğrulama için `SHA256SUMS` sağlanır.
+
+## Kod imzalama politikası (Code signing policy)
+
+Windows sürümleri henüz imzalı değil; SignPath Foundation başvurusunu hazırlıyoruz. Sürümleri kimin onayladığı ve nelerin imzalandığı için [Code signing policy](CODE_SIGNING_POLICY.md) sayfasına (İngilizce) bakın.
 
 ## Kaynaktan derleme
 

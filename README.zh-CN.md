@@ -26,11 +26,7 @@
 ## 赞助商
 
 <a href="https://modelgo.ai/?utm_source=pibot&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=pibot&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/sponsors/modelgo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/sponsors/modelgo-light.svg" />
-    <img src="docs/assets/sponsors/modelgo-light.svg" alt="ModelGo" height="36" />
-  </picture>
+  <img src="docs/assets/sponsors/modelgo-zh.jpg" alt="ModelGo：一个 API Key 接入 100+ 模型" width="800" />
 </a>
 
 一个 API key，调用全球大模型
@@ -111,6 +107,10 @@ Pi Bot 支持 macOS 13 Ventura 及以上、Windows 10 / 11 和 64 位 Linux。�
 安卓版也在官网下载。iOS 版正在 TestFlight 公开测试：先在 iPhone 上安装 TestFlight，再打开 https://testflight.apple.com/join/uUHRmfsu ；有 Mac 和 Xcode 也可以[自己编译](apps/mobile/docs/ios-build.zh-CN.md)。
 
 所有安装包都由 GitHub Actions 从本仓库构建，附 `SHA256SUMS` 可以校验。
+
+## 代码签名政策（Code signing policy）
+
+Windows 安装包还没有签名，正在准备向 SignPath Foundation 申请。谁批准发布、哪些文件会签名，见 [Code signing policy](CODE_SIGNING_POLICY.md)（英文）。
 
 ## 试用团队模板
 

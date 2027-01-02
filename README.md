@@ -28,11 +28,7 @@ Already using [pi](https://pi.dev)? Run `pi install npm:pibot-desktop`, then typ
 ## Sponsors
 
 <a href="https://modelgo.ai/?utm_source=pibot&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=pibot&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/sponsors/modelgo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/sponsors/modelgo-light.svg" />
-    <img src="docs/assets/sponsors/modelgo-light.svg" alt="ModelGo" height="36" />
-  </picture>
+  <img src="docs/assets/sponsors/modelgo-en.jpg" alt="ModelGo: one API key for 100+ models" width="800" />
 </a>
 
 One API key, every model.
@@ -157,6 +153,11 @@ TestFlight on your iPhone, then open https://testflight.apple.com/join/uUHRmfsu,
 [build it yourself](apps/mobile/docs/ios-build.md) with a Mac and Xcode.
 
 Every installer is built from this repository by GitHub Actions, with `SHA256SUMS` to check it.
+
+## Code signing policy
+
+Windows releases are not signed yet; we are preparing an application to SignPath Foundation. See the
+[Code signing policy](CODE_SIGNING_POLICY.md) for who approves a release and what gets signed.
 
 ## Try a team template
 

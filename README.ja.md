@@ -30,11 +30,7 @@ Web サイトとダウンロード: <https://pibot.space> · ユーザーガイ�
 ## Sponsors
 
 <a href="https://modelgo.ai/?utm_source=pibot&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=pibot&amp;ad_group_id=readme" target="_blank" rel="noopener noreferrer">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/sponsors/modelgo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="docs/assets/sponsors/modelgo-light.svg" />
-    <img src="docs/assets/sponsors/modelgo-light.svg" alt="ModelGo" height="36" />
-  </picture>
+  <img src="docs/assets/sponsors/modelgo-en.jpg" alt="ModelGo: one API key for 100+ models" width="800" />
 </a>
 
 One API key, every model.
@@ -92,6 +88,10 @@ Pi Bot は macOS 13 Ventura 以降、Windows 10 / 11、64 ビット Linux で動
 - **Windows:** SmartScreen が表示されたら **詳細情報 › 実行** をクリックしてください。Windows と Linux (AppImage) はアプリ内でアップデートできます。
 
 すべてのインストーラーは GitHub Actions でこのリポジトリからビルドされ、`SHA256SUMS` で検証できます。
+
+## コード署名ポリシー（Code signing policy）
+
+Windows 版はまだ署名されていません。SignPath Foundation への申請を準備中です。リリースの承認者と署名対象については [Code signing policy](CODE_SIGNING_POLICY.md)（英語）をご覧ください。
 
 ## ソースからビルド
 
